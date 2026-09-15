@@ -24,14 +24,14 @@ const plexMono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Deepak Kadur — Software Engineer",
+  title: "Deepak Kadur — Software Engineer & Product",
   description:
-    "Software engineer. Built whiz.study to 80,000+ users. Edge computer vision at Zebra Technologies. CS + Business Management, Stony Brook University '26.",
+    "Software engineer who owns the product decisions. Helped found whiz.study, now 100,000+ users. Edge computer vision at Zebra Technologies. CS + Business Management, Stony Brook University '26.",
   metadataBase: new URL("https://dkadur.com"),
   openGraph: {
-    title: "Deepak Kadur — Software Engineer",
+    title: "Deepak Kadur — Software Engineer & Product",
     description:
-      "Built whiz.study to 80,000+ users. Edge AI at Zebra. Open to new-grad software roles.",
+      "Software engineer who owns the product decisions. Helped found whiz.study, now 100,000+ users. Edge AI at Zebra.",
     url: "https://dkadur.com",
     type: "website",
   },

@@ -76,7 +76,7 @@ export default function Outro() {
 
       <div className="outro-reveal mt-24">
         <p className="font-mono text-xs tracking-[0.2em] text-dim uppercase mb-4">
-          Hiring for a new-grad software role?
+          Hiring for a software or product role?
         </p>
         <a
           href="mailto:dkadur7@outlook.com"

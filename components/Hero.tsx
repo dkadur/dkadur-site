@@ -62,7 +62,7 @@ export default function Hero() {
       <div className="grid items-center gap-8 md:gap-12 md:grid-cols-[1.4fr_1fr] max-w-7xl">
         <div>
           <p className="hero-meta font-mono text-xs tracking-[0.2em] text-dim uppercase mb-6 md:mb-10">
-            Stony Brook, NY · open to new-grad software roles, anywhere in the US
+            Stony Brook, NY · will relocate anywhere in the US
           </p>
 
           <h1 className="hero-name font-display uppercase leading-[0.88] text-[16vw] md:text-[10.5vw] tracking-tight">
@@ -71,9 +71,9 @@ export default function Hero() {
           </h1>
 
           <p className="hero-sub mt-5 md:mt-8 max-w-xl text-base md:text-xl text-bone/90">
-            Software engineer. I ship things people actually use: an exam-prep
-            platform with 80,000+ students, and real-time computer vision
-            running on restaurant hardware.
+            Software engineer who also owns what gets built. Helped found an
+            exam-prep platform now serving 100,000+ students, and I build
+            real-time computer vision that runs on restaurant hardware.
           </p>
 
           <nav className="hero-meta mt-6 md:mt-10 flex flex-wrap gap-x-8 gap-y-3 font-mono text-sm">
@@ -104,9 +104,15 @@ export default function Hero() {
             style={{ left: "20%", top: "4%", width: "58%", height: "56%" }}
             aria-hidden="true"
           >
-            <span className="hero-chip absolute top-0 left-0 bg-amber px-2 py-0.5 font-mono text-[11px] font-medium text-ink whitespace-nowrap">
-              new_grad_swe 0.99
-            </span>
+            {/* A detector emits every class it sees, not just one. */}
+            <div className="absolute top-0 left-0 flex flex-col items-start gap-px">
+              <span className="hero-chip bg-amber px-2 py-0.5 font-mono text-[11px] font-medium text-ink whitespace-nowrap">
+                software_engineer 0.99
+              </span>
+              <span className="hero-chip bg-amber px-2 py-0.5 font-mono text-[11px] font-medium text-ink whitespace-nowrap">
+                product 0.99
+              </span>
+            </div>
           </div>
         </div>
       </div>
