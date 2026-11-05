@@ -1,18 +1,19 @@
 import type { Metadata } from "next";
-import { Anton, Archivo, IBM_Plex_Mono } from "next/font/google";
+import { Archivo, IBM_Plex_Mono, Reenie_Beanie } from "next/font/google";
 import "./globals.css";
 import SmoothScroll from "@/components/SmoothScroll";
 
-const anton = Anton({
-  weight: "400",
+const archivo = Archivo({
   subsets: ["latin"],
-  variable: "--font-anton",
+  axes: ["wdth"],
+  variable: "--font-archivo",
   display: "swap",
 });
 
-const archivo = Archivo({
+const reenie = Reenie_Beanie({
+  weight: "400",
   subsets: ["latin"],
-  variable: "--font-archivo",
+  variable: "--font-reenie",
   display: "swap",
 });
 
@@ -24,14 +25,14 @@ const plexMono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Deepak Kadur — Software Engineer & Product",
+  title: "Deepak Kadur",
   description:
-    "Software engineer who owns the product decisions. Helped found whiz.study, now 100,000+ users. Edge computer vision at Zebra Technologies. CS + Business Management, Stony Brook University '26.",
+    "Software engineer building AI products. Founding engineer at whiz.study, now 100,000+ users. Agentic AI at Zebra Technologies. CS + Business Management, Stony Brook University.",
   metadataBase: new URL("https://dkadur.com"),
   openGraph: {
-    title: "Deepak Kadur — Software Engineer & Product",
+    title: "Deepak Kadur",
     description:
-      "Software engineer who owns the product decisions. Helped found whiz.study, now 100,000+ users. Edge AI at Zebra.",
+      "Software engineer building AI products. Founding engineer at whiz.study, now 100,000+ users. Agentic AI at Zebra Technologies.",
     url: "https://dkadur.com",
     type: "website",
   },
@@ -41,8 +42,8 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={`${anton.variable} ${archivo.variable} ${plexMono.variable}`}>
-      <body className="grain bg-ink text-bone">
+    <html lang="en" className={`${archivo.variable} ${plexMono.variable} ${reenie.variable}`}>
+      <body>
         <SmoothScroll>{children}</SmoothScroll>
       </body>
     </html>
